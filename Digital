@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ULAGAMMAL U | Digital Profile</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to right, #dfe9f3, #ffffff);
+    }
+
+    header {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    header h1 {
+        font-size: 40px;
+    }
+
+    header p {
+        font-size: 18px;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    section {
+        background: white;
+        margin: 20px 0;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    section:hover {
+        transform: scale(1.02);
+    }
+
+    h2 {
+        color: #764ba2;
+        border-bottom: 2px solid #ddd;
+        padding-bottom: 5px;
+    }
+
+    ul {
+        padding-left: 20px;
+        line-height: 1.8;
+    }
+
+    .project {
+        border-left: 6px solid #667eea;
+        padding-left: 15px;
+        margin-top: 15px;
+        background: #f9f9ff;
+        border-radius: 10px;
+        padding: 15px;
+    }
+
+    .contact a {
+        display: inline-block;
+        margin: 10px 10px 0 0;
+        padding: 10px 15px;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: bold;
+    }
+
+    .github {
+        background: black;
+    }
+
+    .linkedin {
+        background: #0a66c2;
+    }
+
+    .email {
+        background: #e63946;
+    }
+
+    .contact a:hover {
+        opacity: 0.8;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background: #333;
+        color: white;
+        margin-top: 30px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ULAGAMMAL U</h1>
+    <p>Electronics & Communication Engineering Student | Embedded Systems Enthusiast</p>
+</header>
+
+<div class="container">
+
+<section>
+    <h2>🎓 About Me</h2>
+    <p>
+        I am an Electronics and Communication Engineering student with a strong interest in embedded systems, 
+        circuit design, and emerging technologies. I am passionate about developing innovative solutions 
+        and continuously improving my technical skills.
+    </p>
+</section>
+
+<section>
+    <h2>🛠 Skills</h2>
+    <ul>
+        <li>C Programming</li>
+    </ul>
+</section>
+
+<section>
+    <h2>🚀 Projects</h2>
+
+    <div class="project">
+        <h3>Animal Detection System for Rural Safety</h3>
+        <p>
+            Detects animal movement near rural homes using sensors and alerts users through buzzer notification.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Bio-Inspired Artificial Neuron Circuits for Neuromorphic Computing</h3>
+        <p>
+            Designed circuits that mimic neural behavior for neuromorphic computing applications.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>AI-Based Government Mapping Scheme</h3>
+        <p>
+            Developed an AI-based system concept to map and analyze government schemes for better accessibility.
+        </p>
+    </div>
+
+</section>
+
+<section>
+    <h2>🏆 Achievements</h2>
+    <ul>
+        <li>Presented Rural Animal Detection Project</li>
+        <li>Active learner in electronics and programming</li>
+    </ul>
+</section>
+
+<section>
+    <h2>📜 Certifications</h2>
+    <ul>
+        <li>SACOEISUM Winning Certificate</li>
+        <li>Participated in Ideathon</li>
+    </ul>
+</section>
+
+<section class="contact">
+    <h2>📞 Contact</h2>
+
+    <a href="mailto:ulagammalu.ug.25.ec@francisxavier.ac.in" class="email">Email</a>
+    <a href="https://github.com/ulagammaluma16-afk" target="_blank" class="github">GitHub</a>
+    <a href="https://www.linkedin.com/in/ulagammal-u-3640a3382" target="_blank" class="linkedin">LinkedIn</a>
+
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 ULAGAMMAL U | Digital Portfolio</p>
+</footer>
+
+</body>
+</html>
